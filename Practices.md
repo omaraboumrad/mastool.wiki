@@ -62,3 +62,17 @@ M009 | use of list as a default arg
 
     def foo(x, y=[]):
         pass
+
+Code | Message
+--- | ---
+M010 | use of "if" expression as statement
+
+    a if b else c
+
+Code | Message
+--- | ---
+M011 | use of a comprehension as statement
+
+    [a for a in b]
+    {a:b for a, b in c}
+    {a for a in b}
