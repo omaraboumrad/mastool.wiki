@@ -76,3 +76,9 @@ M011 | use of a comprehension as statement
     [a for a in b]
     {a:b for a, b in c}
     {a for a in b}
+
+Code | Message
+--- | ---
+M012 | use of a generator as statement
+
+    (a for a in b)
